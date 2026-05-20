@@ -1,0 +1,41 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador QR</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Librería QR -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Generador de Código QR</h1>
+
+        <p>
+            Escribe un texto o enlace para generar un QR.
+        </p>
+
+        <input 
+            type="text" 
+            id="qrText" 
+            placeholder="Ejemplo: https://miweb.com"
+        >
+
+        <button onclick="generateQR()">
+            Generar QR
+        </button>
+
+        <div id="qrcode"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
